@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T20:45:27.440Z",
+  "updatedAt": "2026-12-01T13:59:24.867Z",
   "games": {
     "blox-fruits": {
       "active": [],
@@ -35,7 +35,7 @@
         "SECRET_ADMIN",
         "TRIPLEABUSE"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-11-30T20:45:27.440Z"
     },
     "grow-a-garden": {
@@ -53,7 +53,7 @@
         "LUNARGLOW10",
         "torigate"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-07T14:29:27.836Z"
     },
     "dress-to-impress": {
@@ -222,7 +222,7 @@
         "WINTERUPDATE",
         "YEAROFTHESNAKE"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-07T14:29:27.836Z"
     },
     "brookhaven": {
@@ -505,7 +505,7 @@
         }
       ],
       "expired": [],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-07T14:29:27.836Z"
     },
     "adopt-me": {
@@ -526,7 +526,7 @@
         "SUMMERBREAK",
         "SUMMERSALE"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-07T14:29:27.836Z"
     },
     "pet-simulator-99": {
@@ -551,7 +551,7 @@
         "TitanicFireDragon",
         "VWJ33JE6SLED"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": null
     },
     "murder-mystery-2": {
@@ -575,7 +575,7 @@
         "SUB0",
         "TH3N3XTL3V3L"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": null
     },
     "jailbreak": {
@@ -665,7 +665,7 @@
         "Winter22",
         "WinterUpdate2021"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-07T14:29:27.836Z"
     },
     "bee-swarm-simulator": {
@@ -740,7 +740,7 @@
         "WeekExtension",
         "Wink"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-07T14:29:27.836Z"
     },
     "arsenal": {
@@ -819,7 +819,7 @@
         "POG",
         "TROLLFACE"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-07T14:29:27.836Z"
     },
     "blade-ball": {
@@ -910,7 +910,7 @@
         "XMAS",
         "ZEROGRAVITY"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-07T14:29:27.836Z"
     },
     "shindo-life": {
@@ -1074,7 +1074,7 @@
         "ShindoLifeTakenDown!",
         "Year5ShindoLife!"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-11-30T20:45:27.440Z"
     },
     "king-legacy": {
@@ -1197,30 +1197,26 @@
         "YT10K",
         "YT90KCELEBRATION"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-11-14T14:43:55.209Z"
     },
     "fruit-battlegrounds": {
       "active": [
         {
-          "code": "BIGMILLIHUNNID!",
-          "reward": "2000 Gems"
+          "code": "1M140KWOWZA",
+          "reward": "800 Gems"
         },
         {
-          "code": "CODEFIX",
-          "reward": "Free Title"
+          "code": "EVENHIGHER!",
+          "reward": "800 Gems"
         },
         {
           "code": "HIGHER1M120K",
           "reward": "800 Gems"
         },
         {
-          "code": "ITSTHEBILLION!",
-          "reward": "600 Gems"
-        },
-        {
           "code": "YOO1M110K!",
-          "reward": "2000 Gems"
+          "reward": "800 Gems"
         }
       ],
       "expired": [
@@ -1256,9 +1252,11 @@
         "BIG8HUNDO!",
         "BIGB1RD",
         "BIGDAY",
+        "BIGMILLIHUNNID!",
         "BIGUPDATE20",
         "CLEANREB00T",
         "CLOSERR990K!",
+        "CODEFIX",
         "COOKEDPASTRY!",
         "CRASHL4NDING!",
         "DAHUNT2024",
@@ -1273,6 +1271,7 @@
         "IAMLEOPARD",
         "ICEW0LF",
         "ILOV3C4NDY",
+        "ITSTHEBILLION!",
         "ITSTIME!!",
         "JEEZ630",
         "KOLDKRAZE!",
@@ -1323,8 +1322,8 @@
         "WOWZER910",
         "YOOO560"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
-      "lastChangeAt": "2026-10-07T14:29:27.836Z"
+      "checkedAt": "2026-12-01T13:59:24.867Z",
+      "lastChangeAt": "2026-12-01T13:59:24.867Z"
     },
     "anime-vanguards": {
       "active": [
@@ -1514,7 +1513,7 @@
         "Wrath",
         "YT200K"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-11-30T20:45:27.440Z"
     },
     "all-star-tower-defense": {
@@ -1806,7 +1805,7 @@
         "world3ishere",
         "youtubekingluffy350kdone"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-11-30T20:45:27.440Z"
     },
     "ninja-legends": {
@@ -1960,7 +1959,7 @@
         "sparkninja20",
         "treeninja400"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-07T14:29:27.836Z"
     },
     "muscle-legends": {
@@ -2055,7 +2054,7 @@
         }
       ],
       "expired": [],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-18T08:17:05.423Z"
     },
     "bubble-gum-simulator-infinity": {
@@ -2177,7 +2176,7 @@
         "Thanks",
         "Whoops"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-07T14:29:27.836Z"
     },
     "fisch": {
@@ -2333,7 +2332,7 @@
         "WRATHOFOLYMPUS",
         "WrathOfOlympus"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-11-30T20:45:27.440Z"
     },
     "type-soul": {
@@ -2661,7 +2660,7 @@
         "youdidntexpectheretobeasecondonedidyou",
         "yurrrrlistenman"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-26T08:35:47.763Z"
     },
     "a-universal-time": {
@@ -2739,18 +2738,18 @@
         "WONDEROFWHO",
         "YAREYARE"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-10T08:08:18.805Z"
     },
     "peroxide": {
       "active": [
         {
-          "code": "445kLikesDupersGoAway",
-          "reward": "+ 15 Product Essence and +1 Slot"
+          "code": "460kLikesNice",
+          "reward": "20 Product Essence"
         },
         {
-          "code": "StayHydrated",
-          "reward": "+ 15 Product Essence"
+          "code": "Thanksgiving2026GobbleGobble",
+          "reward": "15 Product Essence"
         }
       ],
       "expired": [
@@ -2785,11 +2784,14 @@
         "425kLikes",
         "435kLikes",
         "440kLikes",
+        "445kLikesDupersGoAway",
         "445kLikesYipee",
         "450KLikesWithUpdateSoon",
         "4thJuly2025",
         "4thJuly2026",
+        "AccidentallyReleasedHellverseMyBadReversed",
         "AlvinAndTheChipmunks",
+        "Big300KGroup",
         "ChoppedChin",
         "Chung",
         "Chungsmas",
@@ -2829,10 +2831,12 @@
         "Relic29",
         "Serveroutage925",
         "ServerRestartToday",
+        "SetroApologyCodeReal",
         "shutdowntofixnpcs",
         "SkibiShutdown",
         "sorry4thebugs",
         "SorryForDelay",
+        "StayHydrated",
         "TasteTheRainbow",
         "ThanksRoblox",
         "The1HourOfDoomAndDespair",
@@ -2851,8 +2855,8 @@
         "YayAHalloweenUpdate",
         "YouDoNotHaveShikai"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
-      "lastChangeAt": "2026-10-07T14:29:27.836Z"
+      "checkedAt": "2026-12-01T13:59:24.867Z",
+      "lastChangeAt": "2026-12-01T13:59:24.867Z"
     },
     "anime-adventures": {
       "active": [
@@ -2943,7 +2947,7 @@
         "UPDATESOON5189",
         "VIGILANTE"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-11-23T05:29:38.635Z"
     },
     "gym-league": {
@@ -3251,7 +3255,7 @@
         "UPDATE2",
         "WEREBACK"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-27T08:31:45.486Z"
     },
     "basketball-zero": {
@@ -3532,7 +3536,7 @@
         "wowforgotcode",
         "YIPPEE3V3"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-11-21T21:25:22.629Z"
     },
     "volleyball-legends": {
@@ -3898,7 +3902,7 @@
         "YOGAN_RETURNS",
         "YOGAN_REWORK"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-11-28T16:35:33.942Z"
     },
     "blue-lock-rivals": {
@@ -4267,7 +4271,7 @@
         "ZANTESUHERE",
         "ZOMBIETIME"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-11-29T05:21:04.884Z"
     },
     "ninja-time": {
@@ -4575,7 +4579,7 @@
         "YTIntervention!",
         "zrb4iano"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-11-30T20:45:27.440Z"
     },
     "steal-a-brainrot": {
@@ -4608,7 +4612,7 @@
         "WAVERIDER4FREELOL",
         "WSUMMERUPD1"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-07T14:29:27.836Z"
     },
     "99-nights-in-the-forest": {
@@ -4629,7 +4633,7 @@
       "expired": [
         "happyhalloween"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-08T16:11:44.737Z"
     },
     "driving-empire": {
@@ -4732,7 +4736,7 @@
         "VALENTINES",
         "Winterfest2023"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-07T14:29:27.836Z"
     },
     "restaurant-tycoon-2": {
@@ -4764,15 +4768,11 @@
         "underwater",
         "winter2024"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-07T14:29:27.836Z"
     },
     "rivals": {
       "active": [
-        {
-          "code": "BACK2BACK",
-          "reward": "RIA26 Best Shooter Charm (All Weapons)"
-        },
         {
           "code": "BONUS",
           "reward": "1 Key"
@@ -4782,20 +4782,12 @@
           "reward": "1 Key"
         },
         {
-          "code": "COMMUNITY27",
-          "reward": "x1 Community Wrap"
-        },
-        {
           "code": "ELBILLUG",
           "reward": "Nothing (joke code, it’s GULLIBLE spelled backwards)"
         },
         {
-          "code": "FREE206",
+          "code": "FREE208",
           "reward": "3 Keys"
-        },
-        {
-          "code": "NOSNIYGAMESONTOP",
-          "reward": "RIA26 Best Studio Emote"
         },
         {
           "code": "roblox_rtc",
@@ -4805,6 +4797,7 @@
       "expired": [
         "100MVISITS",
         "5B_VISITS_WHATTTTTT",
+        "BACK2BACK",
         "BESTSHOOTERGAME",
         "CANNONBALLLLL",
         "COCONUTBONK",
@@ -4827,6 +4820,7 @@
         "COMMUNITY24",
         "COMMUNITY25",
         "COMMUNITY26",
+        "COMMUNITY27",
         "COMMUNITY3",
         "COMMUNITY4",
         "COMMUNITY5",
@@ -4869,9 +4863,11 @@
         "FREE199",
         "FREE200",
         "FREE202",
+        "FREE206",
         "HAPPYRIVALSWEEN",
         "IMMELTINGHELP",
         "IREADCHANGELOGS",
+        "NOSNIYGAMESONTOP",
         "RELEASE",
         "REWARD26",
         "RIVALSSUMMER",
@@ -4881,8 +4877,8 @@
         "THANKYOU_1BVISITS!",
         "WRATH"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
-      "lastChangeAt": "2026-11-14T04:44:11.703Z"
+      "checkedAt": "2026-12-01T13:59:24.867Z",
+      "lastChangeAt": "2026-12-01T13:59:24.867Z"
     },
     "grow-a-garden-2": {
       "active": [
@@ -4904,7 +4900,7 @@
         }
       ],
       "expired": [],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-07T14:29:27.836Z"
     },
     "anime-fighting-simulator": {
@@ -5152,7 +5148,7 @@
         "SORRYFORSHUTDOWN",
         "THANKSFOR20K"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-11-30T20:45:27.440Z"
     },
     "no-limit-lifting-simulator-2": {
@@ -5163,7 +5159,7 @@
         }
       ],
       "expired": [],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-07T14:29:27.836Z"
     },
     "restaurant-tycoon-3": {
@@ -5332,7 +5328,7 @@
         "Vitolinocode",
         "WeirdBlox"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-24T16:17:49.029Z"
     },
     "elemental-dungeon": {
@@ -5411,7 +5407,7 @@
         "WERESOSORRYDELAYS2",
         "XMAS"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-07T14:29:27.836Z"
     },
     "murder-mystery-v": {
@@ -5433,7 +5429,7 @@
         "TYFOR10M",
         "VALP"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-07T14:29:27.836Z"
     },
     "bloxstrike": {
@@ -5497,7 +5493,7 @@
         "WEAREBACK",
         "WINTER2025"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-11-01T00:35:12.716Z"
     },
     "slayers-2": {
@@ -5534,7 +5530,7 @@
         "SORRYFORSHUTDOWN",
         "SPINS50"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-11-30T20:45:27.440Z"
     },
     "anime-zero": {
@@ -5620,6 +5616,10 @@
           "reward": "25 trait rerolls, 500 gems, 25 lucky spins, 25k coins"
         },
         {
+          "code": "REBORN",
+          "reward": "Free Rewards"
+        },
+        {
           "code": "RELEASE",
           "reward": "1 Lucky Spins, 10 rolls, and 2.5k Gold"
         },
@@ -5685,30 +5685,29 @@
         }
       ],
       "expired": [],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
-      "lastChangeAt": "2026-11-02T08:51:30.888Z"
+      "checkedAt": "2026-12-01T13:59:24.867Z",
+      "lastChangeAt": "2026-12-01T13:59:24.867Z"
     },
     "drill-to-earths-core": {
       "active": [
         {
-          "code": "DTEC",
+          "code": "FEAST",
           "reward": "500 Cores"
         },
         {
-          "code": "GAMENAME",
-          "reward": "500 Cores"
-        },
-        {
-          "code": "TRICKORTREAT",
+          "code": "FORGE",
           "reward": "500 Cores"
         }
       ],
       "expired": [
+        "DTEC",
         "Expiration",
+        "GAMENAME",
+        "TRICKORTREAT",
         "Typos"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
-      "lastChangeAt": "2026-10-25T08:17:24.115Z"
+      "checkedAt": "2026-12-01T13:59:24.867Z",
+      "lastChangeAt": "2026-12-01T13:59:24.867Z"
     },
     "prehistoric-farm": {
       "active": [
@@ -5769,7 +5768,7 @@
         "OGURICAPSORRY",
         "SORRYFORDELAYS"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-11-01T00:35:12.716Z"
     },
     "vampire-life": {
@@ -5779,8 +5778,20 @@
           "reward": "4x XP for 2 hours"
         },
         {
+          "code": "DAMMMBUGS1K",
+          "reward": "4x XP for 1 hour"
+        },
+        {
+          "code": "GAMEPASSXPFREE",
+          "reward": "4x XP for 30 minutes"
+        },
+        {
           "code": "KAISERTORTOYT",
           "reward": "2x XP for 2 hours"
+        },
+        {
+          "code": "ROBLOXDONTLIKEBLOOD",
+          "reward": "3x XP for 1 hour"
         },
         {
           "code": "THX10KLIKES26",
@@ -5830,8 +5841,8 @@
         "THANKS700L",
         "ThankYou300"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
-      "lastChangeAt": "2026-10-27T00:23:14.346Z"
+      "checkedAt": "2026-12-01T13:59:24.867Z",
+      "lastChangeAt": "2026-12-01T13:59:24.867Z"
     },
     "deep-fishing": {
       "active": [
@@ -5841,6 +5852,14 @@
         },
         {
           "code": "boats",
+          "reward": "5 Meadow Bait"
+        },
+        {
+          "code": "crews",
+          "reward": "5 Meadow Bait"
+        },
+        {
+          "code": "divine",
           "reward": "5 Meadow Bait"
         },
         {
@@ -5864,6 +5883,10 @@
           "reward": "5 Meadow Bait"
         },
         {
+          "code": "ice",
+          "reward": "5 Meadow Bait"
+        },
+        {
           "code": "keys",
           "reward": "5 Meadow Bait"
         },
@@ -5884,8 +5907,16 @@
           "reward": "5 Meadow Bait"
         },
         {
+          "code": "power",
+          "reward": "5 Meadow Bait"
+        },
+        {
           "code": "Release",
           "reward": "$1000"
+        },
+        {
+          "code": "riptide",
+          "reward": "5 Meadow Bait"
         },
         {
           "code": "skins",
@@ -5898,6 +5929,10 @@
         {
           "code": "ThanksforPlaying",
           "reward": "$5000 and Luck Potion"
+        },
+        {
+          "code": "thanksgiving",
+          "reward": "5 Meadow Bait"
         },
         {
           "code": "tidal1000",
@@ -5918,6 +5953,22 @@
         {
           "code": "update12",
           "reward": "3 Tide Bait and Luck Potion"
+        },
+        {
+          "code": "update13",
+          "reward": "3 Tide Bait and a Luck Potion"
+        },
+        {
+          "code": "update14",
+          "reward": "3 Tide Bait and a Luck Potion"
+        },
+        {
+          "code": "update15",
+          "reward": "3 Tide Bait and 1 Luck Potion"
+        },
+        {
+          "code": "update16",
+          "reward": "3 Tide Bait and a Luck Potion"
         },
         {
           "code": "Update2",
@@ -5952,30 +6003,38 @@
           "reward": "3 Tide Bait and Luck Potion"
         },
         {
+          "code": "verdant",
+          "reward": "5 Meadow Bait"
+        },
+        {
           "code": "volcano",
+          "reward": "5 Meadow Bait"
+        },
+        {
+          "code": "yinyang",
           "reward": "5 Meadow Bait"
         }
       ],
       "expired": [],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
-      "lastChangeAt": "2026-11-02T08:51:30.888Z"
+      "checkedAt": "2026-12-01T13:59:24.867Z",
+      "lastChangeAt": "2026-12-01T13:59:24.867Z"
     },
     "anime-mysterious": {
       "active": [
         {
-          "code": "SHARDSPEND",
+          "code": "BIGCODE",
           "reward": "2x Mysterious Fragments, 5x Mythic Fragments, 10x Legend Fragments, 10x Epic Fragments, 10x Rare Fragments, 1,000x Coins, and 1,000x Jewels"
         },
         {
-          "code": "SORRYFORDELAY",
-          "reward": "50x Characteristics, 1,000x Coins, and 1,000x Jewels"
-        },
-        {
-          "code": "THANKSFORWAITING",
+          "code": "ENJOYUPDATE2",
           "reward": "25x Characteristics, 25x Stats Rerolls, 25x Reroll All Stats, 1,000x Coins, and 1,000x Jewels"
         },
         {
-          "code": "UPDATE1",
+          "code": "SUMMEREVENT",
+          "reward": "50x Characteristics, 1,000x Coins, and 1,000x Jewels"
+        },
+        {
+          "code": "UPDATE2",
           "reward": "20x Characteristics, 25x Release Capsules, 25x Halloween Capsules, 20x Bingo Coins, 1,000x Coins, and 1,000x Jewels"
         }
       ],
@@ -5983,18 +6042,25 @@
         "500KVISIT",
         "5KCCU",
         "ANIMEMYSTERIOUS",
+        "DARKNESSISENDINGSOON",
+        "ENJOYUPDATE",
         "FATESTAYNIGHT",
         "FULLRELEASE",
         "GILGAMESH",
         "HALLOWEENEVENT",
+        "HALLOWEENPART2",
         "HAPPYHALLOWEEN",
         "IAMATOMIC",
         "ILOVEUALLGUYS",
+        "ONEMONTHANIMEMYSTERIOUS",
         "RELEASE",
+        "SHARDSPEND",
+        "SORRYFORDELAY",
         "SRYFORBUGS",
         "SRYFORBUGS2",
         "SRYFORBUGSANDFIXBALANCE",
         "SRYFORLATEUPDATE",
+        "SRYFORNEWMODEBUGGEDS",
         "SRYFORRESTART",
         "SRYFORRESTART2",
         "THANKFOR12KCCU",
@@ -6004,6 +6070,7 @@
         "THANKS800CCUAND3KMEMBERS",
         "THANKSFOR1000CCU",
         "THANKSFOR10KCCU",
+        "THANKSFOR10MVISITS",
         "THANKSFOR1800CCU",
         "THANKSFOR1MVITS",
         "THANKSFOR20KMEMBERDISCORD",
@@ -6014,12 +6081,15 @@
         "THANKSFOR7000CCU",
         "THANKSFOR8000CCU",
         "THANKSFOR9000CCU",
+        "THANKSFORWAITING",
         "UPDATE05",
         "UPDATE075",
+        "UPDATE1",
+        "UPDATE1.25",
         "WORLDISALWAYSLEEP"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
-      "lastChangeAt": "2026-10-28T00:30:17.493Z"
+      "checkedAt": "2026-12-01T13:59:24.867Z",
+      "lastChangeAt": "2026-12-01T13:59:24.867Z"
     },
     "survive-a-million-monkeys": {
       "active": [
@@ -6049,7 +6119,7 @@
         }
       ],
       "expired": [],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-18T08:17:05.423Z"
     },
     "dungeon-lootr": {
@@ -6059,12 +6129,28 @@
           "reward": "20x Lucky Spins, 3x Perfect Reforge Stones, 3x Spirit Prisms"
         },
         {
+          "code": "PHANTOMVAULT",
+          "reward": "3x Perfect Reforge Stones and 3 Spirit Prisms"
+        },
+        {
+          "code": "TOWERASCENSION",
+          "reward": "10x Lucky Spins, 5 Exotic Ingots"
+        },
+        {
+          "code": "UPDAT55",
+          "reward": "25x Lucky Spins, 3 Aspect Gems"
+        },
+        {
           "code": "UPDATE3.5",
           "reward": "25x Lucky Spins, 3x Aspect Gems, 5x Affix Seals, 10x Reforge Stone Bundles"
         },
         {
           "code": "UPDATE4",
           "reward": "5x Aspect Gems"
+        },
+        {
+          "code": "UPDATE5",
+          "reward": "3 Aspect Gems"
         },
         {
           "code": "VASTO",
@@ -6126,8 +6212,8 @@
         "UPDATE3",
         "WEEKENDBUFFS"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
-      "lastChangeAt": "2026-11-03T08:49:39.400Z"
+      "checkedAt": "2026-12-01T13:59:24.867Z",
+      "lastChangeAt": "2026-12-01T13:59:24.867Z"
     },
     "fish-it": {
       "active": [
@@ -6201,7 +6287,7 @@
         "XMAS2024",
         "YEEHAW"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-11-29T16:41:56.156Z"
     },
     "dandy-s-world": {
@@ -6268,18 +6354,18 @@
         "SPOOKYSEASON",
         "TENMILLION"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-11-17T06:18:55.483Z"
     },
     "jujutsu-shenanigans": {
       "active": [
         {
           "code": "A7D2L26RNEPG74A3Q",
-          "reward": "Free Emote"
+          "reward": "Nep Achievement and Woven Insight Emote"
         },
         {
           "code": "RIA2026",
-          "reward": "Free Emote"
+          "reward": "$100 and Free Emote"
         }
       ],
       "expired": [
@@ -6292,11 +6378,15 @@
         "WHYEMOTEDISSAPEAR",
         "X6X31F47UN8JM1NEP"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-08T07:35:30.520Z"
     },
     "anime-dice": {
       "active": [
+        {
+          "code": "100KCCU",
+          "reward": "100x Trait Rerolls, 100x Gems, and 1x Pumpkin Jackpot"
+        },
         {
           "code": "100KLIKES",
           "reward": "3 Lucky Spins, 10 Trait Rerolls, 10 Gems"
@@ -6338,12 +6428,16 @@
           "reward": "3 Lucky Spins, 3 Trait Rerolls, 3 Gems"
         },
         {
-          "code": "Halloween",
-          "reward": "1 Pumpkin Jackpot"
+          "code": "BIOMES",
+          "reward": "2x Harvest Jackpot"
         },
         {
           "code": "JpCoooooode",
           "reward": "5 Lucky Spins, 30 Trait Rerolls, 30 Gems"
+        },
+        {
+          "code": "LEAFTOWER",
+          "reward": "2x Acorn Luck II, 1k Leaves, 1x Harvest Jackpot, 2x Maple Syrup II"
         },
         {
           "code": "RELEASE",
@@ -6360,6 +6454,14 @@
         {
           "code": "UPDATE10",
           "reward": "50 Trait Rerolls, 50 Lucky Spins, 1 Pumpkin Jackpot"
+        },
+        {
+          "code": "UPDATE11",
+          "reward": "50x Trait Rerolls, 50x Gems, and 3x Lucky Spins"
+        },
+        {
+          "code": "UPDATE12",
+          "reward": "60x Gems, 60x Trait Rerolls, 3x Lucky Spins"
         },
         {
           "code": "UPDATE2",
@@ -6393,8 +6495,8 @@
       "expired": [
         "JPCALLING"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
-      "lastChangeAt": "2026-10-26T08:35:47.763Z"
+      "checkedAt": "2026-12-01T13:59:24.867Z",
+      "lastChangeAt": "2026-12-01T13:59:24.867Z"
     },
     "1-speed-keyboard-escape-candy-chocolate": {
       "active": [
@@ -6404,7 +6506,7 @@
         }
       ],
       "expired": [],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-08T07:35:30.520Z"
     },
     "sol-s-rng": {
@@ -6484,7 +6586,7 @@
         "word999aura",
         "XMASPART2"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-11-28T16:35:33.942Z"
     },
     "the-strongest-battlegrounds": {
@@ -6767,7 +6869,7 @@
         }
       ],
       "expired": [],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-08T07:35:30.520Z"
     },
     "1-loot-to-forge": {
@@ -6785,7 +6887,7 @@
         "Expiration",
         "Typos"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-20T08:24:11.146Z"
     },
     "evade": {
@@ -6845,7 +6947,7 @@
         "theaftermath",
         "thebig5"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-08T07:35:30.520Z"
     },
     "drag-drive-simulator": {
@@ -6916,7 +7018,7 @@
         "THX4MILLIONADVCOMMUNITY",
         "WELCOMERAMADAN2026"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-11-16T17:51:11.243Z"
     },
     "ball-vs-ball": {
@@ -6935,6 +7037,10 @@
         },
         {
           "code": "UPD12",
+          "reward": "100 Coins"
+        },
+        {
+          "code": "UPD15",
           "reward": "100 Coins"
         },
         {
@@ -6971,8 +7077,8 @@
         }
       ],
       "expired": [],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
-      "lastChangeAt": "2026-11-05T08:49:51.462Z"
+      "checkedAt": "2026-12-01T13:59:24.867Z",
+      "lastChangeAt": "2026-12-01T13:59:24.867Z"
     },
     "doors": {
       "active": [
@@ -7076,7 +7182,7 @@
         "THEHUNT",
         "THREE"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-08T07:35:30.520Z"
     },
     "blockspin": {
@@ -7614,7 +7720,7 @@
         "UNDER_THE_BARREL",
         "UPDATEOMEGA"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-08T07:35:30.520Z"
     },
     "sniper-arena": {
@@ -7640,7 +7746,7 @@
         "FREELIKE5",
         "weaponfix"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-23T08:26:28.404Z"
     },
     "build-an-ant-empire": {
@@ -7679,7 +7785,7 @@
         "wnus13",
         "xn287hx"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-11-18T16:54:32.304Z"
     },
     "command-an-army": {
@@ -7788,7 +7894,7 @@
         "SHIELDBREAKER",
         "SORRY"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-11-14T14:43:55.209Z"
     },
     "grand-piece-online": {
@@ -7877,7 +7983,7 @@
         "XLOTSOFREROLLS4",
         "XLOTSOFREROLLS5"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-08T07:35:30.520Z"
     },
     "hypershot": {
@@ -7897,7 +8003,7 @@
         "SIXSEVEN",
         "THANKSGIVING"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-08T07:35:30.520Z"
     },
     "anime-breaker": {
@@ -7940,6 +8046,10 @@
         },
         {
           "code": "125KFAVORITES",
+          "reward": "200 Emeralds"
+        },
+        {
+          "code": "126KFAVS",
           "reward": "200 Emeralds"
         },
         {
@@ -7988,6 +8098,14 @@
         },
         {
           "code": "27MVISITS",
+          "reward": "200 Emeralds"
+        },
+        {
+          "code": "28MVISITS",
+          "reward": "200 Emeralds"
+        },
+        {
+          "code": "29MVISITS",
           "reward": "200 Emeralds"
         },
         {
@@ -8063,7 +8181,23 @@
           "reward": "200 Emeralds"
         },
         {
+          "code": "ACCESSORYPASSIVES",
+          "reward": "200 Emeralds"
+        },
+        {
+          "code": "AMULETSINGHOSTLY",
+          "reward": "200 Emeralds"
+        },
+        {
           "code": "AUTOTRIAL",
+          "reward": "200 Emeralds"
+        },
+        {
+          "code": "AVATARPASSIVE",
+          "reward": "200 Emeralds"
+        },
+        {
+          "code": "BEASTS",
           "reward": "200 Emeralds"
         },
         {
@@ -8083,6 +8217,14 @@
           "reward": "200 Emeralds"
         },
         {
+          "code": "BROKEN",
+          "reward": "200 Emeralds"
+        },
+        {
+          "code": "CATAWAKENING",
+          "reward": "200 Emeralds"
+        },
+        {
           "code": "CLASSTREE",
           "reward": "200 Emeralds and 2 of every T2 Potion"
         },
@@ -8091,7 +8233,19 @@
           "reward": "200 Emeralds"
         },
         {
+          "code": "CONTRACTS",
+          "reward": "200 Emeralds"
+        },
+        {
           "code": "CURSEDHIGH",
+          "reward": "200 Emeralds"
+        },
+        {
+          "code": "DEVILCITY",
+          "reward": "200 Emeralds"
+        },
+        {
+          "code": "DISASTER",
           "reward": "200 Emeralds"
         },
         {
@@ -8100,6 +8254,10 @@
         },
         {
           "code": "ESDEATH",
+          "reward": "200 Emeralds"
+        },
+        {
+          "code": "EXTRAMASCOT",
           "reward": "200 Emeralds"
         },
         {
@@ -8119,6 +8277,10 @@
           "reward": "200 Emeralds"
         },
         {
+          "code": "HAUNTEDHOUSE",
+          "reward": "200 Emeralds"
+        },
+        {
           "code": "HOLLOW",
           "reward": "200 Emeralds"
         },
@@ -8135,7 +8297,27 @@
           "reward": "200 Emeralds"
         },
         {
+          "code": "LUCKYCATS",
+          "reward": "200 Emeralds"
+        },
+        {
+          "code": "MECHAFORGE",
+          "reward": "200 Emeralds"
+        },
+        {
+          "code": "METEORTOTEM",
+          "reward": "200 Emeralds"
+        },
+        {
+          "code": "MINERSZONE",
+          "reward": "200 Emeralds"
+        },
+        {
           "code": "NEWAURA",
+          "reward": "200 Emeralds"
+        },
+        {
+          "code": "NEWBP",
           "reward": "200 Emeralds"
         },
         {
@@ -8195,8 +8377,24 @@
           "reward": "200 Emeralds"
         },
         {
+          "code": "OCCULTTREE",
+          "reward": "200 Emeralds"
+        },
+        {
+          "code": "ORIGINS",
+          "reward": "200 Emeralds"
+        },
+        {
+          "code": "PUNCHCITY",
+          "reward": "200 Emeralds"
+        },
+        {
           "code": "RELEASE",
           "reward": "2 of every Potion"
+        },
+        {
+          "code": "RELICS",
+          "reward": "200 Emeralds"
         },
         {
           "code": "ROGERSTATS",
@@ -8212,6 +8410,10 @@
         },
         {
           "code": "SHUTZOMBIES",
+          "reward": "200 Emeralds"
+        },
+        {
+          "code": "SORRYFORDELAY",
           "reward": "200 Emeralds"
         },
         {
@@ -8243,13 +8445,17 @@
           "reward": "200 Emeralds"
         },
         {
+          "code": "WINGSPASSIVES",
+          "reward": "200 Emeralds"
+        },
+        {
           "code": "ZANPAKUTOS",
           "reward": "200 Emeralds"
         }
       ],
       "expired": [],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
-      "lastChangeAt": "2026-11-14T20:21:20.965Z"
+      "checkedAt": "2026-12-01T13:59:24.867Z",
+      "lastChangeAt": "2026-12-01T13:59:24.867Z"
     },
     "berry-avenue-rp": {
       "active": [
@@ -8702,7 +8908,7 @@
         "9297309472",
         "9906339057"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-08T07:35:30.520Z"
     },
     "100-days-at-sea": {
@@ -8745,7 +8951,7 @@
         "POTION",
         "SKELLY"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-11-14T20:21:20.965Z"
     },
     "anime-astral-simulator": {
@@ -9639,7 +9845,7 @@
         "Expiration",
         "Typos"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-11-30T20:45:27.440Z"
     },
     "attack-on-titan-revolution": {
@@ -9781,7 +9987,7 @@
         "WEBSITE",
         "WZINS"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-11-13T15:52:59.353Z"
     },
     "squid-game-x": {
@@ -9989,7 +10195,7 @@
         "UPDATE5RELEASE",
         "UPDATE7RELEASE"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-08T07:35:30.520Z"
     },
     "build-the-pyramid": {
@@ -10048,7 +10254,7 @@
         "UPANDCOMINGPC1",
         "UPGRADES5K"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-25T08:17:24.115Z"
     },
     "creatures-of-sonaria-survive-kaiju-animals": {
@@ -10080,7 +10286,7 @@
         "WELCOMETORECODE",
         "ZotoYoutuber"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-08T07:35:30.520Z"
     },
     "duck-duck": {
@@ -10095,13 +10301,17 @@
         "LVLUP",
         "QUACKEDEGGS"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-08T07:35:30.520Z"
     },
     "search-for-the-needle": {
       "active": [
         {
           "code": "100MVISITS",
+          "reward": "120 Gems"
+        },
+        {
+          "code": "Desert",
           "reward": "120 Gems"
         },
         {
@@ -10131,8 +10341,8 @@
         "SOON",
         "WEATHER"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
-      "lastChangeAt": "2026-10-25T08:17:24.115Z"
+      "checkedAt": "2026-12-01T13:59:24.867Z",
+      "lastChangeAt": "2026-12-01T13:59:24.867Z"
     },
     "my-avatar": {
       "active": [
@@ -10144,7 +10354,7 @@
       "expired": [
         "100POINTS"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-08T07:35:30.520Z"
     },
     "untitled-boxing-game": {
@@ -10280,7 +10490,7 @@
         "whitecash",
         "yamcha"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-11-30T20:45:27.440Z"
     },
     "build-a-boat-for-treasure": {
@@ -10295,7 +10505,7 @@
         "Fireworks",
         "GGGOOOAAALLL"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-08T07:35:30.520Z"
     },
     "knife-duels": {
@@ -10319,7 +10529,7 @@
         "SORRYFORBADANTICHEAT",
         "Summer"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-28T08:40:00.256Z"
     },
     "murder-duels": {
@@ -10353,7 +10563,7 @@
         "10KLIKES",
         "1KLIKES"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-08T07:35:30.520Z"
     },
     "wanted": {
@@ -10424,7 +10634,7 @@
         "EASTER",
         "ZORVELLO"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-19T16:23:47.624Z"
     },
     "blue-lock-farm": {
@@ -10473,7 +10683,7 @@
         "BLUETOOTH",
         "HALLOWEENEVENT"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-11-30T20:45:27.440Z"
     },
     "roll-a-fisherman": {
@@ -10508,7 +10718,7 @@
         }
       ],
       "expired": [],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-08T07:35:30.520Z"
     },
     "tower-defense-simulator": {
@@ -10567,7 +10777,7 @@
         "TDS5YEARS!",
         "W33KLICODE"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-08T07:35:30.520Z"
     },
     "fishing-master": {
@@ -10608,7 +10818,7 @@
         "UPD1FM",
         "UPDDELAY"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-24T16:17:49.029Z"
     },
     "runaways": {
@@ -10620,6 +10830,14 @@
         {
           "code": "BOTCHER",
           "reward": "2500 Credz"
+        },
+        {
+          "code": "FLORIDA",
+          "reward": "5,000 Credz"
+        },
+        {
+          "code": "PIZZA",
+          "reward": "2,000 credz"
         },
         {
           "code": "RECVEH",
@@ -10638,13 +10856,17 @@
           "reward": "1 Light Pistol"
         },
         {
+          "code": "TURKEY",
+          "reward": "4,444 Credz"
+        },
+        {
           "code": "VROOM",
           "reward": "3,000 Credz"
         }
       ],
       "expired": [],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
-      "lastChangeAt": "2026-11-01T00:35:12.716Z"
+      "checkedAt": "2026-12-01T13:59:24.867Z",
+      "lastChangeAt": "2026-12-01T13:59:24.867Z"
     },
     "my-anime-mine": {
       "active": [
@@ -10663,6 +10885,10 @@
         {
           "code": "BLUEMOON",
           "reward": "1 Enchanted Dice and 1 Ore Elixir II"
+        },
+        {
+          "code": "ChristmasIsComing",
+          "reward": "Free Rewards"
         },
         {
           "code": "EnchantedStrength",
@@ -10693,8 +10919,24 @@
           "reward": "Free Rewards"
         },
         {
+          "code": "PICKSTORM",
+          "reward": "Free Rewards"
+        },
+        {
           "code": "SOULFORGE",
           "reward": "1 Enchanted Dice and 1 Summon Scroll"
+        },
+        {
+          "code": "TIDEWRECK",
+          "reward": "Free Rewards"
+        },
+        {
+          "code": "TOADMIRE",
+          "reward": "Free Rewards"
+        },
+        {
+          "code": "TRADEBOARD",
+          "reward": "Free Rewards"
         }
       ],
       "expired": [
@@ -10704,8 +10946,8 @@
         "EnchantedFirst50",
         "EnchantedSummons"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
-      "lastChangeAt": "2026-11-01T00:35:12.716Z"
+      "checkedAt": "2026-12-01T13:59:24.867Z",
+      "lastChangeAt": "2026-12-01T13:59:24.867Z"
     },
     "anime-expeditions": {
       "active": [
@@ -10789,7 +11031,7 @@
         "WeekendSurge",
         "wfade"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-11-08T14:43:55.984Z"
     },
     "mini-war": {
@@ -10809,7 +11051,7 @@
         "NOLAGPLZ",
         "tungtungsahur"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-08T07:35:30.520Z"
     },
     "gacha-online-rp": {
@@ -10823,7 +11065,7 @@
         "HELLOWORLD",
         "THANKSGIVING"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-08T07:35:30.520Z"
     },
     "run-a-restaurant": {
@@ -10853,7 +11095,7 @@
         }
       ],
       "expired": [],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-08T07:35:30.520Z"
     },
     "legacy-piece": {
@@ -11064,7 +11306,7 @@
         "update0.75with100bugs!!",
         "whitescreenjumpscare!"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-11-04T16:45:00.722Z"
     },
     "karinderya": {
@@ -11093,7 +11335,7 @@
         "MATERIALSDAW",
         "RELEASE"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-08T07:35:30.520Z"
     },
     "ghost-driver": {
@@ -11120,7 +11362,7 @@
         "THANKSFOR350K",
         "Thanksfor480k"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-25T08:17:24.115Z"
     },
     "dragon-adventures": {
@@ -11176,7 +11418,7 @@
         "winter2022",
         "YUMMY"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-08T07:35:30.520Z"
     },
     "dueling-grounds": {
@@ -11229,7 +11471,7 @@
         "WarhammerBuff2026",
         "WingTheGoat"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-11-01T00:35:12.716Z"
     },
     "war-tycoon": {
@@ -11273,7 +11515,7 @@
         "Social",
         "Victory450k"
       ],
-      "checkedAt": "2026-11-30T20:45:27.440Z",
+      "checkedAt": "2026-12-01T13:59:24.867Z",
       "lastChangeAt": "2026-10-08T07:35:30.520Z"
     }
   }
