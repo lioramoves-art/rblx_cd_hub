@@ -1,266 +1,266 @@
 {
-  "updatedAt": "2027-01-02T04:41:24.165Z",
+  "updatedAt": "2027-01-02T15:01:31.007Z",
   "games": {
     "grow-a-garden": {
       "placeId": 126884695634066,
       "universeId": 7436755782,
-      "name": "[⛄] Grow a Garden 🌶️",
-      "icon": "https://tr.rbxcdn.com/180DAY-c90e6e633afc3945238edc507cce6f90/512/512/Image/Png/noFilter",
-      "playing": 46199,
-      "visits": 36095973905,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "name": "[🌊] Grow a Garden 🌶️",
+      "icon": "https://tr.rbxcdn.com/180DAY-90bebdc777e871f9ce5abd65bf910714/512/512/Image/Png/noFilter",
+      "playing": 48435,
+      "visits": 36096767081,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "brookhaven": {
       "placeId": 4924922222,
       "universeId": 1686885941,
       "name": "Brookhaven 🎁RP",
       "icon": "https://tr.rbxcdn.com/180DAY-ab43030cbcb4fd303de0626792acc93f/512/512/Image/Png/noFilter",
-      "playing": 399094,
-      "visits": 91080319487,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 538256,
+      "visits": 91095459585,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "pet-simulator-99": {
       "placeId": 8737899170,
       "universeId": 3317771874,
       "name": "🎉 [NEW YEAR] Pet Simulator 99! 🥳",
       "icon": "https://tr.rbxcdn.com/180DAY-dcbbe5583e99baf6d2d419c92621f39d/512/512/Image/Png/noFilter",
-      "playing": 103458,
-      "visits": 2846397336,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 115116,
+      "visits": 2847695757,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "murder-mystery-2": {
       "placeId": 142823291,
       "universeId": 66654135,
       "name": "Murder Mystery 2",
       "icon": "https://tr.rbxcdn.com/180DAY-3ac5af325970a745b0156a5358174169/512/512/Image/Png/noFilter",
-      "playing": 288299,
-      "visits": 33298205540,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 309904,
+      "visits": 33307309830,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "jailbreak": {
       "placeId": 606849621,
       "universeId": 245662005,
       "name": "Jailbreak [💰]",
       "icon": "https://tr.rbxcdn.com/180DAY-370570a824d88c089772e280311c2973/512/512/Image/Png/noFilter",
-      "playing": 8644,
-      "visits": 8125383264,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 8424,
+      "visits": 8125743261,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "bee-swarm-simulator": {
       "placeId": 1537690962,
       "universeId": 601130232,
-      "name": "Bee Swarm Simulator",
-      "icon": "https://tr.rbxcdn.com/180DAY-27876377608cefbf097299b332601ae6/512/512/Image/Png/noFilter",
-      "playing": 222200,
-      "visits": 4910838811,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "name": "[🎁 x2] Bee Swarm Simulator",
+      "icon": "https://tr.rbxcdn.com/180DAY-5281f8d2007dcdf40f7d98a6f2fa1013/512/512/Image/Png/noFilter",
+      "playing": 289539,
+      "visits": 4913894031,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "arsenal": {
       "placeId": 286090429,
       "universeId": 111958650,
       "name": "[❄️] Arsenal",
       "icon": "https://tr.rbxcdn.com/180DAY-804afb6ec60e88ba3567bfaf6a20e37d/512/512/Image/Png/noFilter",
-      "playing": 5324,
-      "visits": 6361241940,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 3309,
+      "visits": 6361519510,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "blade-ball": {
       "placeId": 13772394625,
       "universeId": 4777817887,
       "name": "Blade Ball",
       "icon": "https://tr.rbxcdn.com/180DAY-7d6950fe720bb9c47664a27c2446ebff/512/512/Image/Png/noFilter",
-      "playing": 15706,
-      "visits": 6626656130,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 18611,
+      "visits": 6627416794,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "shindo-life": {
       "placeId": 4616652839,
       "universeId": 1511883870,
       "name": "Shindo Life [252]",
       "icon": "https://tr.rbxcdn.com/180DAY-27a9fd834f7e94186ca1ea1f2f16e66a/512/512/Image/Png/noFilter",
-      "playing": 1540,
-      "visits": 2744335879,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 1485,
+      "visits": 2744367746,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "king-legacy": {
       "placeId": 4520749081,
       "universeId": 1451439645,
       "name": "[🐉UPD 11 PART 1🎃] King Legacy",
       "icon": "https://tr.rbxcdn.com/180DAY-04c84ed09a851c6908c3eb13c90a8529/512/512/Image/Png/noFilter",
-      "playing": 10667,
-      "visits": 4163699682,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 10035,
+      "visits": 4164004270,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "fruit-battlegrounds": {
       "placeId": 9224601490,
       "universeId": 3457700596,
       "name": "[OPE V2] Fruit Battlegrounds",
       "icon": "https://tr.rbxcdn.com/180DAY-5b331270d0a5c1096a3acc6cf62b0414/512/512/Image/Png/noFilter",
-      "playing": 1932,
-      "visits": 1089633509,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 1705,
+      "visits": 1089688426,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "anime-vanguards": {
       "placeId": 16146832113,
       "universeId": 5578556129,
       "name": "Vanguards: Embers of Justice",
       "icon": "https://tr.rbxcdn.com/180DAY-7215142c8b0d231dfee895c290c596e6/512/512/Image/Png/noFilter",
-      "playing": 342,
-      "visits": 2113647175,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 360,
+      "visits": 2113654212,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "all-star-tower-defense": {
       "placeId": 4996049426,
       "universeId": 1720936166,
       "name": "[OG] All Star Tower Defense",
       "icon": "https://tr.rbxcdn.com/180DAY-10ad4ce5bcd2101110394bb4a16d01fe/512/512/Image/Png/noFilter",
-      "playing": 1129,
-      "visits": 7977388945,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 1206,
+      "visits": 7977460344,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "ninja-legends": {
       "placeId": 3956818381,
       "universeId": 1335695570,
       "name": "⚡Ninja Legends",
       "icon": "https://tr.rbxcdn.com/180DAY-8ee186a3dd4dd2cf8c15bf7bd3bbea61/512/512/Image/Png/noFilter",
-      "playing": 565,
-      "visits": 2165723675,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 696,
+      "visits": 2165748308,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "muscle-legends": {
       "placeId": 3623096087,
       "universeId": 1268927906,
-      "name": "🎄Muscle Legends [XMAS PASS]",
-      "icon": "https://tr.rbxcdn.com/180DAY-61486e8262b9bf9abe6adb4608a78c1b/512/512/Image/Png/noFilter",
-      "playing": 2602,
-      "visits": 2332139107,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "name": "💪 Muscle Legends",
+      "icon": "https://tr.rbxcdn.com/180DAY-7a6ade5f8cbb0e0362d98476a9436425/512/512/Image/Png/noFilter",
+      "playing": 3386,
+      "visits": 2332202128,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "bubble-gum-simulator-infinity": {
       "placeId": 85896571713843,
       "universeId": 6504986360,
       "name": "[🎊] Bubble Gum Simulator INFINITY",
       "icon": "https://tr.rbxcdn.com/180DAY-e0bf966285924b8ae2691e336e392b95/512/512/Image/Png/noFilter",
-      "playing": 7153,
-      "visits": 645276311,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 7319,
+      "visits": 645412808,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "fisch": {
       "placeId": 16732694052,
       "universeId": 5750914919,
       "name": "Fisch🎄[🎆NEW YEARS]",
       "icon": "https://tr.rbxcdn.com/180DAY-ae448d2f3cf2799b55aa07056d286fed/512/512/Image/Png/noFilter",
-      "playing": 155008,
-      "visits": 5482529787,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 183030,
+      "visits": 5485984357,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "a-universal-time": {
       "placeId": 5130598377,
       "universeId": 1782832995,
       "name": "A Universal Time",
       "icon": "https://tr.rbxcdn.com/180DAY-d77626b04026df09f4823e98e7656d3b/512/512/Image/Png/noFilter",
-      "playing": 772,
-      "visits": 1001576031,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 749,
+      "visits": 1001593391,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "peroxide": {
       "placeId": 9096881148,
       "universeId": 3419284255,
       "name": "🎁 Peroxide 🎄",
       "icon": "https://tr.rbxcdn.com/180DAY-2c90ff8a03c3589f963a86a0668bbd40/512/512/Image/Png/noFilter",
-      "playing": 1370,
-      "visits": 432943898,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 1448,
+      "visits": 432980174,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "anime-adventures": {
       "placeId": 8304191830,
       "universeId": 3183403065,
       "name": "[❄️DUNGEON🪷] Anime Adventures",
       "icon": "https://tr.rbxcdn.com/180DAY-c320d1241ed175afe4efb6761ce0e070/512/512/Image/Png/noFilter",
-      "playing": 59665,
-      "visits": 2827568068,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 63634,
+      "visits": 2828841802,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "gym-league": {
       "placeId": 17450551531,
       "universeId": 5972059550,
       "name": "[CHRISTMAS ❄️] Gym League ",
       "icon": "https://tr.rbxcdn.com/180DAY-1e5f50d31fd535525424c61f917de629/512/512/Image/Png/noFilter",
-      "playing": 552,
-      "visits": 838106541,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 670,
+      "visits": 838128903,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "basketball-zero": {
       "placeId": 130739873848552,
       "universeId": 7028566528,
       "name": "[🎆NEW YEARS] Basketball: Zero",
       "icon": "https://tr.rbxcdn.com/180DAY-71fd91ebcb5a85eff78ad552b4927df4/512/512/Image/Png/noFilter",
-      "playing": 5325,
-      "visits": 1195543030,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 4734,
+      "visits": 1195724833,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "volleyball-legends": {
       "placeId": 73956553001240,
       "universeId": 6931042565,
       "name": "[🎉] Volleyball Legends",
       "icon": "https://tr.rbxcdn.com/180DAY-7fa638745e956076db1432f08956b321/512/512/Image/Png/noFilter",
-      "playing": 71670,
-      "visits": 4430409873,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 74554,
+      "visits": 4433012295,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "ninja-time": {
       "placeId": 8075399143,
       "universeId": 3110388936,
       "name": "[Christmas🎄] Ninja Time",
       "icon": "https://tr.rbxcdn.com/180DAY-df22366a76e0439047b5f1732f30f418/512/512/Image/Png/noFilter",
-      "playing": 476,
-      "visits": 102771583,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 658,
+      "visits": 102791079,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "99-nights-in-the-forest": {
       "placeId": 79546208627805,
       "universeId": 7326934954,
       "name": "99 Nights in the Forest 🔦",
-      "icon": "https://tr.rbxcdn.com/180DAY-19e3aaa1ae731446d75fee81a6a987fb/512/512/Image/Png/noFilter",
-      "playing": 210073,
-      "visits": 31295592375,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "icon": "https://tr.rbxcdn.com/180DAY-06ddc355ec796af2ac4cc0a0a60158d8/512/512/Image/Png/noFilter",
+      "playing": 259429,
+      "visits": 31304123175,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "driving-empire": {
       "placeId": 3351674303,
       "universeId": 1202096104,
       "name": "Driving Empire [🎁WINTERFEST EVENT🎄]",
       "icon": "https://tr.rbxcdn.com/180DAY-d8b443b45482bbf158aedc39ac21a570/512/512/Image/Png/noFilter",
-      "playing": 24938,
-      "visits": 3608065279,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 29121,
+      "visits": 3609259721,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "restaurant-tycoon-2": {
       "placeId": 3398014311,
       "universeId": 1214576306,
       "name": "[🎅] Restaurant Tycoon 2",
       "icon": "https://tr.rbxcdn.com/180DAY-4ff114a926d7d19bd73b52e5fc7b8170/512/512/Image/Png/noFilter",
-      "playing": 1161,
-      "visits": 1659326261,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 1872,
+      "visits": 1659369585,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "grow-a-garden-2": {
       "placeId": 97598239454123,
       "universeId": 10200395747,
       "name": "Grow a Garden 2",
       "icon": "https://tr.rbxcdn.com/180DAY-076fa0b396f5eac77ef9bb004dac1842/512/512/Image/Png/noFilter",
-      "playing": 245,
-      "visits": 1684776819,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 257,
+      "visits": 1684788875,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "anime-fighting-simulator": {
       "placeId": 100429474155186,
       "universeId": 10321202755,
       "name": "[🎄CHRISTMAS🎄] Anime Fighting Simulator",
       "icon": "https://tr.rbxcdn.com/180DAY-0ad14a6a011355b2b12b8701a392bd9b/512/512/Image/Png/noFilter",
-      "playing": 1627,
-      "visits": 61542785,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 1749,
+      "visits": 61556716,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "no-limit-lifting-simulator-2": {
       "placeId": 120901926752670,
@@ -268,53 +268,53 @@
       "name": "[🔥X60] 💪 No Limit Lifting Simulator 2",
       "icon": "https://tr.rbxcdn.com/180DAY-ea25701ffac45880e69f348edf31eb46/512/512/Image/Png/noFilter",
       "playing": 0,
-      "visits": 2678787,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "visits": 2678809,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "restaurant-tycoon-3": {
       "placeId": 119048529960596,
       "universeId": 7094518649,
       "name": "Restaurant Tycoon 3",
       "icon": "https://tr.rbxcdn.com/180DAY-f6807fbbd8363d592030cfa281b30204/512/512/Image/Png/noFilter",
-      "playing": 5676,
-      "visits": 410942659,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 6797,
+      "visits": 411092119,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "elemental-dungeon": {
       "placeId": 10515146389,
       "universeId": 3825332406,
       "name": "[🎄] Elemental Dungeons",
       "icon": "https://tr.rbxcdn.com/180DAY-8ff069a3dc5c2b725cfd6714fcbbcfdd/512/512/Image/Png/noFilter",
-      "playing": 507,
-      "visits": 262092191,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 464,
+      "visits": 262143326,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "bloxstrike": {
       "placeId": 114234929420007,
       "universeId": 7633926880,
       "name": "[❄️] BloxStrike",
-      "icon": "https://tr.rbxcdn.com/180DAY-f3ac5a43b9daaa05bb85d3e5b92b0398/512/512/Image/Png/noFilter",
-      "playing": 6847,
-      "visits": 406017081,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "icon": "https://tr.rbxcdn.com/180DAY-37b196f2b8bf78d19e1db8a3d3296d4f/512/512/Image/Png/noFilter",
+      "playing": 20855,
+      "visits": 406748238,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "anime-zero": {
       "placeId": 114574503491412,
       "universeId": 10512942223,
       "name": "Anime Zero [UPDATE] 🌟",
       "icon": "https://tr.rbxcdn.com/180DAY-10101528a094c8dfec4acf5f7afb2d29/512/512/Image/Png/noFilter",
-      "playing": 177,
-      "visits": 62673831,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 242,
+      "visits": 62688320,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "prehistoric-farm": {
       "placeId": 139780970631001,
       "universeId": 10768944292,
       "name": "Prehistoric Farm [DEPTHS UPD👹]",
       "icon": "https://tr.rbxcdn.com/180DAY-5dbe41dc37d3e97955be0bd5baeb56c7/512/512/Image/Png/noFilter",
-      "playing": 31,
-      "visits": 7885008,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 37,
+      "visits": 7886203,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "vampire-life": {
       "placeId": 122287678911982,
@@ -323,151 +323,151 @@
       "icon": "https://tr.rbxcdn.com/180DAY-577031814a6437d09311627dd0c5c42f/512/512/Image/Png/noFilter",
       "playing": 237,
       "visits": 9184215,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "deep-fishing": {
       "placeId": 132239307080610,
       "universeId": 10526853622,
       "name": "[💎] Deep Fishing🎣",
       "icon": "https://tr.rbxcdn.com/180DAY-29e7734ac5a12b74f52f2e3d6eef2a23/512/512/Image/Png/noFilter",
-      "playing": 1419,
-      "visits": 40738231,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 1296,
+      "visits": 40778852,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "dungeon-lootr": {
       "placeId": 106484206883664,
       "universeId": 9656201728,
       "name": "[ZERO] Dungeon Lootr",
       "icon": "https://tr.rbxcdn.com/180DAY-b99ec9592ceba79f95874b4b495b4e3a/512/512/Image/Png/noFilter",
-      "playing": 51,
-      "visits": 33745259,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 74,
+      "visits": 33749506,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "fish-it": {
       "placeId": 121864768012064,
       "universeId": 6701277882,
       "name": "[❄️UPD] Fish It! 🐟",
       "icon": "https://tr.rbxcdn.com/180DAY-5ed81f4fc0851a64f5a32ec24bf6d2d8/512/512/Image/Png/noFilter",
-      "playing": 92968,
-      "visits": 4900247775,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 91304,
+      "visits": 4900966829,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "jujutsu-shenanigans": {
       "placeId": 9391468976,
       "universeId": 3508322461,
       "name": "Jujutsu Shenanigans",
       "icon": "https://tr.rbxcdn.com/180DAY-e27277bbda2ba2efdb47a1863df2da3d/512/512/Image/Png/noFilter",
-      "playing": 90507,
-      "visits": 8374936769,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 88189,
+      "visits": 8378120758,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "anime-dice": {
       "placeId": 113290951185459,
       "universeId": 10708913337,
       "name": "[🎅] Anime Dice",
       "icon": "https://tr.rbxcdn.com/180DAY-0cdfdf9b8187e92dd69359535d2dcce9/512/512/Image/Png/noFilter",
-      "playing": 534,
-      "visits": 188462782,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 532,
+      "visits": 188477816,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "1-speed-keyboard-escape-candy-chocolate": {
       "placeId": 95082159892680,
       "universeId": 9584852943,
       "name": "[X2] +1 Speed Keyboard Escape | Candy & Chocolate",
-      "icon": "https://tr.rbxcdn.com/180DAY-384743e9e1ff999bd2f6d1582e87f9d2/512/512/Image/Png/noFilter",
-      "playing": 12311,
-      "visits": 6857828206,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "icon": "https://tr.rbxcdn.com/180DAY-b51046defd9c6aae626946e82d9d43c1/512/512/Image/Png/noFilter",
+      "playing": 17208,
+      "visits": 6859060172,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "sol-s-rng": {
       "placeId": 15532962292,
       "universeId": 5361032378,
       "name": "Sol's RNG x Ado [ XMAS UPDATE🎄]",
       "icon": "https://tr.rbxcdn.com/180DAY-7b20d027351fdc12585e899ae75c2f7a/512/512/Image/Png/noFilter",
-      "playing": 35131,
-      "visits": 2401111758,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 33990,
+      "visits": 2401988364,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "the-strongest-battlegrounds": {
       "placeId": 10449761463,
       "universeId": 3808081382,
       "name": "The Strongest Battlegrounds",
       "icon": "https://tr.rbxcdn.com/180DAY-626ff7dfa38ca3e268be77f44f70cef1/512/512/Image/Png/noFilter",
-      "playing": 91633,
-      "visits": 20018128159,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 88377,
+      "visits": 20022679262,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "drag-drive-simulator": {
       "placeId": 131378148336503,
       "universeId": 7089588429,
       "name": "(EVENT x BIG UPDATE 🎉) Drag Drive Simulator",
       "icon": "https://tr.rbxcdn.com/180DAY-3b06ef01ef9c21b68f7ec0a4c6015cf6/512/512/Image/Png/noFilter",
-      "playing": 19601,
-      "visits": 750667581,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 11951,
+      "visits": 751547811,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "doors": {
       "placeId": 6516141723,
       "universeId": 2440500124,
       "name": "DOORS 👁️",
       "icon": "https://tr.rbxcdn.com/180DAY-162de85b0d395c94c02f367b52dc5ddd/512/512/Image/Png/noFilter",
-      "playing": 11127,
-      "visits": 8128930950,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 15512,
+      "visits": 8129702836,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "blockspin": {
       "placeId": 104715542330896,
       "universeId": 6765805766,
       "name": "BlockSpin 🔪 ",
       "icon": "https://tr.rbxcdn.com/180DAY-3fa1cc9c917b841b5630adea21e87134/512/512/Image/Png/noFilter",
-      "playing": 17942,
-      "visits": 1410390839,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 13255,
+      "visits": 1410936352,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "sniper-arena": {
       "placeId": 122446657157717,
       "universeId": 9534705677,
       "name": "[🎉New Year!] Sniper Arena",
-      "icon": "https://tr.rbxcdn.com/180DAY-102af109a098b7f600db84d8494a7ddc/512/512/Image/Png/noFilter",
-      "playing": 9727,
-      "visits": 412993692,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "icon": "https://tr.rbxcdn.com/180DAY-aa6571461242c55c5ea17a927916a09b/512/512/Image/Png/noFilter",
+      "playing": 10015,
+      "visits": 413553265,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "grand-piece-online": {
       "placeId": 1730877806,
       "universeId": 648454481,
       "name": "[🔥GEAR 4🔥] Grand Piece Online",
       "icon": "https://tr.rbxcdn.com/180DAY-bcda484a9c48444d5881e548d3eeadcf/512/512/Image/Png/noFilter",
-      "playing": 11735,
-      "visits": 1368817862,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 11694,
+      "visits": 1369101893,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "hypershot": {
       "placeId": 17516596118,
       "universeId": 5995470825,
       "name": "[🔥NEW MYTHICS] Hypershot",
       "icon": "https://tr.rbxcdn.com/180DAY-42622d646140e338b1b53cddc450eef2/512/512/Image/Png/noFilter",
-      "playing": 22100,
-      "visits": 1521108033,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 21172,
+      "visits": 1521995503,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "berry-avenue-rp": {
       "placeId": 8481844229,
       "universeId": 3240075297,
       "name": "Berry Avenue 🏠 RP",
       "icon": "https://tr.rbxcdn.com/180DAY-836e77fee624c4e5cad799814166215d/512/512/Image/Png/noFilter",
-      "playing": 45680,
-      "visits": 9195697921,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 44603,
+      "visits": 9197426003,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "100-days-at-sea": {
       "placeId": 70411440483149,
       "universeId": 9167377564,
       "name": "100 Days at Sea ",
       "icon": "https://tr.rbxcdn.com/180DAY-39a46132e9e5bdeea6203ef8bc4bc325/512/512/Image/Png/noFilter",
-      "playing": 15263,
-      "visits": 502240539,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 14280,
+      "visits": 502754487,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "anime-astral-simulator": {
       "placeId": 113236157544232,
@@ -476,250 +476,250 @@
       "icon": "https://tr.rbxcdn.com/180DAY-f796bdd235438983adda6e17491c0a1c/512/512/Image/Png/noFilter",
       "playing": 0,
       "visits": 53214560,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "attack-on-titan-revolution": {
       "placeId": 13379208636,
       "universeId": 4658598196,
       "name": "❄️ Attack on Titan Revolution ❄️",
       "icon": "https://tr.rbxcdn.com/180DAY-71892f9fe174d45e8cd4a297144113ff/512/512/Image/Png/noFilter",
-      "playing": 22919,
-      "visits": 1338410980,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 24427,
+      "visits": 1339242323,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "squid-game-x": {
       "placeId": 7554888362,
       "universeId": 2936053166,
       "name": "[🎅] Squid Game X",
       "icon": "https://tr.rbxcdn.com/180DAY-334d65d70384d4b12926408dfd1fc3ad/512/512/Image/Png/noFilter",
-      "playing": 20305,
-      "visits": 2506945880,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 20121,
+      "visits": 2508264676,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "creatures-of-sonaria-survive-kaiju-animals": {
       "placeId": 5233782396,
       "universeId": 1831550657,
       "name": "🎁 Creatures of Sonaria 🎄 Survive Kaiju Animals",
       "icon": "https://tr.rbxcdn.com/180DAY-1f3a3d8a1743b34e7deea65c2c953004/512/512/Image/Png/noFilter",
-      "playing": 25962,
-      "visits": 2370060427,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 25936,
+      "visits": 2370608860,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "duck-duck": {
       "placeId": 135486323963203,
       "universeId": 9825259729,
       "name": "Duck Duck (Tag) 🦆",
       "icon": "https://tr.rbxcdn.com/180DAY-fbff933fcccbfa6dbd59fc7fa743c730/512/512/Image/Png/noFilter",
-      "playing": 125,
-      "visits": 41068736,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 88,
+      "visits": 41074184,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "my-avatar": {
       "placeId": 75387700043737,
       "universeId": 7554119808,
       "name": "🛍️ My Avatar!",
       "icon": "https://tr.rbxcdn.com/180DAY-6456e2461fc537a77f35c225493137b9/512/512/Image/Png/noFilter",
-      "playing": 31046,
-      "visits": 606924057,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 26021,
+      "visits": 608000596,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "untitled-boxing-game": {
       "placeId": 13621938427,
       "universeId": 4730278139,
       "name": "[IRON FIST REWORK] untitled boxing game🥊",
       "icon": "https://tr.rbxcdn.com/180DAY-e7255e69dd9d083dd7796db6f579889b/512/512/Image/Png/noFilter",
-      "playing": 13257,
-      "visits": 1554464262,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 12273,
+      "visits": 1555072318,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "build-a-boat-for-treasure": {
       "placeId": 537413528,
       "universeId": 210851291,
       "name": "Build A Boat For Treasure",
       "icon": "https://tr.rbxcdn.com/180DAY-88172459d6aec8bf28e99556fc0562a8/512/512/Image/Png/noFilter",
-      "playing": 10883,
-      "visits": 5296275260,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 12785,
+      "visits": 5296610727,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "knife-duels": {
       "placeId": 112731528776884,
       "universeId": 9641502068,
       "name": "KNIFE DUELS ",
-      "icon": "https://tr.rbxcdn.com/180DAY-3d99657f7952a38a2b8923cea92a5fd6/512/512/Image/Png/noFilter",
-      "playing": 10873,
-      "visits": 239413856,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "icon": "https://tr.rbxcdn.com/180DAY-e5b10319eaa383dcc463bb0528f663e6/512/512/Image/Png/noFilter",
+      "playing": 14788,
+      "visits": 240477473,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "murder-duels": {
       "placeId": 120851538706364,
       "universeId": 9561553764,
       "name": "Murder Duels",
       "icon": "https://tr.rbxcdn.com/180DAY-12e0a61bd3f401b259db38d93bc68df2/512/512/Image/Png/noFilter",
-      "playing": 5774,
-      "visits": 381616051,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 6077,
+      "visits": 382061880,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "wanted": {
       "placeId": 14438406081,
       "universeId": 4987856151,
       "name": "Wanted [🎁EVENT]",
       "icon": "https://tr.rbxcdn.com/180DAY-10cd66c81218ad19d341f6213494373b/512/512/Image/Png/noFilter",
-      "playing": 4938,
-      "visits": 179346757,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 5808,
+      "visits": 179545819,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "tower-defense-simulator": {
       "placeId": 3260590327,
       "universeId": 1176784616,
       "name": "Tower Defense Simulator",
       "icon": "https://tr.rbxcdn.com/180DAY-eba692935126ef4891c13d4200431109/512/512/Image/Png/noFilter",
-      "playing": 17469,
-      "visits": 5172473837,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 20114,
+      "visits": 5173321547,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "runaways": {
       "placeId": 118418618261207,
       "universeId": 7585140258,
       "name": "RUNAWAYS [beta]",
       "icon": "https://tr.rbxcdn.com/180DAY-238f549ca93dbe85a71387e028faf53f/512/512/Image/Png/noFilter",
-      "playing": 5280,
-      "visits": 203382279,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 2713,
+      "visits": 203521508,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "my-anime-mine": {
       "placeId": 79389059854988,
       "universeId": 10740316645,
       "name": "⛏️ My Anime Mine",
       "icon": "https://tr.rbxcdn.com/180DAY-94f432cbd503d82ab7306cc81192555d/512/512/Image/Png/noFilter",
-      "playing": 5949,
-      "visits": 52592884,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 5683,
+      "visits": 52674654,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "mini-war": {
       "placeId": 131346454575416,
       "universeId": 9837612476,
-      "name": "[UPD] Mini War",
-      "icon": "https://tr.rbxcdn.com/180DAY-f2cc6542635de232b8ebf9a3083474b9/512/512/Image/Png/noFilter",
-      "playing": 3542,
-      "visits": 389430359,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "name": "[5H] Mini War",
+      "icon": "https://tr.rbxcdn.com/180DAY-32d9a2b985cd224d0ce57a7d032eaf50/512/512/Image/Png/noFilter",
+      "playing": 3896,
+      "visits": 389513248,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "gacha-online-rp": {
       "placeId": 5289509545,
       "universeId": 1852226622,
       "name": "Gacha Online ❄️ RP",
       "icon": "https://tr.rbxcdn.com/180DAY-b0716f49716d1c9cc4d29c85b233c5c8/512/512/Image/Png/noFilter",
-      "playing": 15351,
-      "visits": 3063191600,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 16499,
+      "visits": 3063544167,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "run-a-restaurant": {
       "placeId": 77843161404023,
       "universeId": 9970645639,
       "name": "[🎄] Run a Restaurant!",
       "icon": "https://tr.rbxcdn.com/180DAY-8eec0f2f5ac6b77df3642a59dc1d1202/512/512/Image/Png/noFilter",
-      "playing": 2091,
-      "visits": 146075762,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 2208,
+      "visits": 146126883,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "ghost-driver": {
       "placeId": 137228775845999,
       "universeId": 10173311467,
       "name": "Ghost Driver",
       "icon": "https://tr.rbxcdn.com/180DAY-0411461229816019a01bfefca40b0bce/512/512/Image/Png/noFilter",
-      "playing": 5436,
-      "visits": 173085968,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 5149,
+      "visits": 173343706,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "dragon-adventures": {
       "placeId": 3475397644,
       "universeId": 1235188606,
       "name": "[🎁] Dragon Adventures 🐉",
       "icon": "https://tr.rbxcdn.com/180DAY-b665c449f7eeabd85fd652520f7b9068/512/512/Image/Png/noFilter",
-      "playing": 7062,
-      "visits": 1777625779,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 7694,
+      "visits": 1777794337,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "dueling-grounds": {
       "placeId": 94217045453265,
       "universeId": 9051406594,
       "name": "[⚔️SCYTHE] Dueling Grounds",
       "icon": "https://tr.rbxcdn.com/180DAY-10ae5ddb3b170588259089b88772f5ae/512/512/Image/Png/noFilter",
-      "playing": 7781,
-      "visits": 501036573,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 7599,
+      "visits": 501698791,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "war-tycoon": {
       "placeId": 4639625707,
       "universeId": 1526814825,
       "name": "[CHINOOK] War Tycoon",
       "icon": "https://tr.rbxcdn.com/180DAY-fe31417af8b2914539b7dde7eee9fe08/512/512/Image/Png/noFilter",
-      "playing": 3490,
-      "visits": 1167387733,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 5171,
+      "visits": 1167516828,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "blox-fruits": {
       "placeId": 2753915549,
       "universeId": 994732206,
       "name": "[FREE 🎁] Blox Fruits",
       "icon": "https://tr.rbxcdn.com/180DAY-fe9d424e4ee9e6c60a6e9d81decaf758/512/512/Image/Png/noFilter",
-      "playing": 803983,
-      "visits": 66829385309,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 847376,
+      "visits": 66853388053,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "dress-to-impress": {
       "placeId": 15101393044,
       "universeId": 5203828273,
       "name": "[NEW CODE 🎇] Dress To Impress",
       "icon": "https://tr.rbxcdn.com/180DAY-8a7060f189793efc2693820e71c26fdb/512/512/Image/Png/noFilter",
-      "playing": 47770,
-      "visits": 11612614831,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 60176,
+      "visits": 11614420810,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "adopt-me": {
       "placeId": 920587237,
       "universeId": 383310974,
       "name": "[1.2X!🎄] Adopt Me!",
       "icon": "https://tr.rbxcdn.com/180DAY-65979d235f6f39b8609e08ce5a56d2c4/512/512/Image/Png/noFilter",
-      "playing": 228631,
-      "visits": 46091578739,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 251745,
+      "visits": 46094989064,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "type-soul": {
       "placeId": 14067600077,
       "universeId": 4871329703,
       "name": "TYPE://SOUL",
       "icon": "https://tr.rbxcdn.com/180DAY-d8cf9573eb6d3bca9b419ec279fc8c4a/512/512/Image/Png/noFilter",
-      "playing": 843,
-      "visits": 819841892,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 376,
+      "visits": 819875237,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "blue-lock-rivals": {
       "placeId": 18668065416,
       "universeId": 6325068386,
       "name": "[CHRIS PRINCE] Blue Lock: Rivals",
       "icon": "https://tr.rbxcdn.com/180DAY-e28ad878c12d2f0140bea893010d1bcd/512/512/Image/Png/noFilter",
-      "playing": 12708,
-      "visits": 5107625806,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 13537,
+      "visits": 5108092891,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "steal-a-brainrot": {
       "placeId": 109983668079237,
       "universeId": 7709344486,
       "name": "Steal a Brainrot",
-      "icon": "https://tr.rbxcdn.com/180DAY-83f8ac1dc3b7b0692e7618ac1c0725fa/512/512/Image/Png/noFilter",
-      "playing": 132212,
-      "visits": 75151888101,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "icon": "https://tr.rbxcdn.com/180DAY-85d8d11d9168656726110f499a149442/512/512/Image/Png/noFilter",
+      "playing": 101992,
+      "visits": 75157810988,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "rivals": {
       "placeId": 17625359962,
       "universeId": 6035872082,
       "name": "RIVALS",
       "icon": "https://tr.rbxcdn.com/180DAY-14ed4e2a2c6a39a7e1adeb6e150e1391/512/512/Image/Png/noFilter",
-      "playing": 171824,
-      "visits": 20236991560,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 183149,
+      "visits": 20246770876,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "murder-mystery-v": {
       "placeId": 77782329753446,
@@ -727,179 +727,179 @@
       "name": "🎯 Murder Mystery PVP",
       "icon": "https://tr.rbxcdn.com/180DAY-dcebdd1e67382820c686695c03890106/512/512/Image/Png/noFilter",
       "playing": 0,
-      "visits": 48199,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "visits": 48205,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "slayers-2": {
       "placeId": 16205713724,
       "universeId": 5595353122,
       "name": "[❄️ WINTER PT. 1] Project Slayers 2",
       "icon": "https://tr.rbxcdn.com/180DAY-a8b7cd91675eecedb61909dfaf36b06a/512/512/Image/Png/noFilter",
-      "playing": 2681,
-      "visits": 175042112,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 3171,
+      "visits": 175101779,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "drill-to-earths-core": {
       "placeId": 101906032112547,
       "universeId": 9796898051,
       "name": "[🎁] Drill to Earth’s Core 🌎",
       "icon": "https://tr.rbxcdn.com/180DAY-5bfa148bce6f2ffeb54e5154ca541b69/512/512/Image/Png/noFilter",
-      "playing": 12309,
-      "visits": 124356476,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 11303,
+      "visits": 124649778,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "anime-mysterious": {
       "placeId": 117949143041402,
       "universeId": 10116272705,
       "name": "[ 🏴‍☠️ UPDATE 2.5 ] Anime Mysterious",
       "icon": "https://tr.rbxcdn.com/180DAY-9f5a1c5c18767e17b73bc1beeebc710e/512/512/Image/Png/noFilter",
-      "playing": 1,
-      "visits": 11685484,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 2,
+      "visits": 11685546,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "survive-a-million-monkeys": {
       "placeId": 99409088950210,
       "universeId": 10673920146,
       "name": "[🎄] Survive a Million Monkeys",
       "icon": "https://tr.rbxcdn.com/180DAY-8485a6c0836249abf4b7123e5b2b9f03/512/512/Image/Png/noFilter",
-      "playing": 841,
-      "visits": 78495202,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 476,
+      "visits": 78521120,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "dandy-s-world": {
       "placeId": 16116270224,
       "universeId": 5569032992,
       "name": "🎁 Dandy's World [Christmas]",
       "icon": "https://tr.rbxcdn.com/180DAY-6093dff343fbaf7149ff7ba465b5ee73/512/512/Image/Png/noFilter",
-      "playing": 118787,
-      "visits": 8481164191,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 114360,
+      "visits": 8485279169,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "1-loot-to-forge": {
       "placeId": 118805555015549,
       "universeId": 10684750879,
       "name": "[🎄]+1 Loot To Forge",
       "icon": "https://tr.rbxcdn.com/180DAY-933c3d4689bb61d220d3d862135f8637/512/512/Image/Png/noFilter",
-      "playing": 643,
-      "visits": 102591721,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 595,
+      "visits": 102615796,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "evade": {
       "placeId": 9872472334,
       "universeId": 3647333358,
       "name": "🎄Evade🎁",
       "icon": "https://tr.rbxcdn.com/180DAY-24a038ae58798fdbe1228e3cd7196079/512/512/Image/Png/noFilter",
-      "playing": 76282,
-      "visits": 9758477557,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 84176,
+      "visits": 9762361278,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "ball-vs-ball": {
       "placeId": 96510596525082,
       "universeId": 10685282333,
       "name": "Ball VS Ball [❄️ Xmas]",
       "icon": "https://tr.rbxcdn.com/180DAY-f5c6f294ee7f0a4fb7032f496af5445c/512/512/Image/Png/noFilter",
-      "playing": 3855,
-      "visits": 239519690,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 4291,
+      "visits": 239756427,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "build-an-ant-empire": {
       "placeId": 78490532994307,
       "universeId": 10436530264,
       "name": "Build An Ant Empire",
       "icon": "https://tr.rbxcdn.com/180DAY-a42b54650e00c0b17420673157b31bf0/512/512/Image/Png/noFilter",
-      "playing": 29,
-      "visits": 32919044,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 28,
+      "visits": 32920057,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "command-an-army": {
       "placeId": 101770480176177,
       "universeId": 10258991999,
       "name": "[❄️] Command An Army",
       "icon": "https://tr.rbxcdn.com/180DAY-fa11f0d199335997781c6d7292efad30/512/512/Image/Png/noFilter",
-      "playing": 2510,
-      "visits": 110636136,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 2672,
+      "visits": 110737998,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "anime-breaker": {
       "placeId": 109928390521457,
       "universeId": 10675117523,
       "name": "[🦖KAIJUS] Anime Breaker",
       "icon": "https://tr.rbxcdn.com/180DAY-51319ab60e27a459891df677360d4ae7/512/512/Image/Png/noFilter",
-      "playing": 161,
-      "visits": 30849319,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 205,
+      "visits": 30853884,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "build-the-pyramid": {
       "placeId": 123720558354386,
       "universeId": 10765012427,
       "name": "Build the Pyramid!",
       "icon": "https://tr.rbxcdn.com/180DAY-a7af722fd672a643cc6419d6b1f97ec6/512/512/Image/Png/noFilter",
-      "playing": 277,
-      "visits": 55658673,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 319,
+      "visits": 55671433,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "search-for-the-needle": {
       "placeId": 77108422251420,
       "universeId": 10756011174,
       "name": "[❄] Search For The Needle",
       "icon": "https://tr.rbxcdn.com/180DAY-2669a5e66c73beb413b3aff77c314b69/512/512/Image/Png/noFilter",
-      "playing": 604,
-      "visits": 127429792,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 656,
+      "visits": 127453976,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "blue-lock-farm": {
       "placeId": 132767904294856,
       "universeId": 10700618962,
       "name": "[❄️XMAS] Blue Lock Farm",
-      "icon": "https://tr.rbxcdn.com/180DAY-edd2d8a663c18bd46671c8eb759804fc/512/512/Image/Png/noFilter",
-      "playing": 1896,
-      "visits": 58901303,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "icon": "https://tr.rbxcdn.com/180DAY-18c04b119f16ae132b4c8e521ae85df3/512/512/Image/Png/noFilter",
+      "playing": 2345,
+      "visits": 58987190,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "roll-a-fisherman": {
       "placeId": 90920025162454,
       "universeId": 10636331438,
       "name": "[🎆 NEW YEAR'S] Roll a Fisherman 🎣",
       "icon": "https://tr.rbxcdn.com/180DAY-2999476f47c57c88bb448f4e68338f83/512/512/Image/Png/noFilter",
-      "playing": 52,
-      "visits": 16942021,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 41,
+      "visits": 16942969,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "fishing-master": {
       "placeId": 99925503388128,
       "universeId": 10039889230,
       "name": "[Remastered] Fishing Master",
       "icon": "https://tr.rbxcdn.com/180DAY-d3734c2b52d9fdfbdfe45194a8e64839/512/512/Image/Png/noFilter",
-      "playing": 1002,
-      "visits": 14293332,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 750,
+      "visits": 14324322,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "anime-expeditions": {
       "placeId": 84515722934860,
       "universeId": 7613921865,
       "name": "[UPDATE 6.0❄️] Anime Expeditions ",
       "icon": "https://tr.rbxcdn.com/180DAY-023afea42e9277e80c43d91d56ee0c49/512/512/Image/Png/noFilter",
-      "playing": 5240,
-      "visits": 823308406,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 5810,
+      "visits": 823503929,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "legacy-piece": {
       "placeId": 111097829542198,
       "universeId": 9880286438,
       "name": "[🎃]Legacy Piece ",
       "icon": "https://tr.rbxcdn.com/180DAY-e102bc32bcfd912a8e99884337d5c55d/512/512/Image/Png/noFilter",
-      "playing": 39,
-      "visits": 37230494,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 42,
+      "visits": 37231710,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     },
     "karinderya": {
       "placeId": 116497287371701,
       "universeId": 10648820673,
       "name": "[🍲] Karinderya!",
       "icon": "https://tr.rbxcdn.com/180DAY-f20411a7decf2a089a79bc4061f4a402/512/512/Image/Png/noFilter",
-      "playing": 1257,
-      "visits": 102593296,
-      "fetchedAt": "2027-01-02T04:41:24.165Z"
+      "playing": 1360,
+      "visits": 102639015,
+      "fetchedAt": "2027-01-02T15:01:31.007Z"
     }
   }
 }
